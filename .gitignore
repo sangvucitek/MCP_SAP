@@ -1,0 +1,3 @@
+# MCP config (contains credentials)
+.mcp.json
+.mcp*.json

@@ -1,0 +1,21 @@
+{
+  "name": "zoho-desk-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local MCP server exposing Zoho Desk REST API as tools.",
+  "bin": {
+    "zoho-desk-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs",
+    "fetch-org-id": "node fetch-org-id.mjs",
+    "exchange-grant-code": "node exchange-grant-code.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  }
+}

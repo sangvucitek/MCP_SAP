@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__vsp-on-Premise__WriteProgram",
+      "mcp__vsp-on-Premise-CDV-DEV-100__GetConnectionInfo",
+      "mcp__vsp-on-Premise-CDV-DEV-100__GetObjectStructure",
+      "mcp__vsp-on-Premise-CDV-DEV-100__GrepPackage",
+      "mcp__vsp-on-Premise-CDV-DEV-100__SearchObject",
+      "mcp__vsp-on-Premise-CDV-DEV-100__GetTransaction"
+    ]
+  }
+}
